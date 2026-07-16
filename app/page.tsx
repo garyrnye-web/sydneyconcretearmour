@@ -1,9 +1,27 @@
-import TextScrambleHero from "@/components/examples/text-scramble-demo";
+import { SiteHeader } from "@/components/site/site-header";
+import { Hero } from "@/components/site/hero";
+import { Services } from "@/components/site/services";
+import { Process } from "@/components/site/process";
+import { ProcessDetail } from "@/components/site/process-detail";
+import { Colours } from "@/components/site/colours";
+import { WhyUs } from "@/components/site/why-us";
+import { Contact } from "@/components/site/contact";
+import { SiteFooter } from "@/components/site/site-footer";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-1 flex-col items-center justify-center bg-background">
-      <TextScrambleHero />
-    </div>
+    <>
+      <SiteHeader />
+      <main>
+        <Hero />
+        <Services />
+        <Process />
+        <ProcessDetail />
+        <Colours />
+        <WhyUs />
+        <Contact />
+      </main>
+      <SiteFooter />
+    </>
   );
 }
